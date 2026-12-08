@@ -1,33 +1,55 @@
 # EduMeet
 
-## Lancer le backend
+Application backend dédiée à la gestion d'événements étudiants, développée dans le cadre d'un projet académique de Mastère à l'ESGI.
 
-- Générer la base de données ou après modification de schema faire
+## Présentation
 
-```sh
+EduMeet est un projet orienté backend dont l'objectif est de fournir les services nécessaires à une application d'événements étudiants.
+
+## Stack technique
+
+- Go
+- Fiber
+- Redis
+- JWT pour l'authentification
+- Prometheus pour la supervision
+
+## Démarrage et commandes utiles
+
+Les commandes ci-dessous sont celles prévues par le projet. Elles doivent être exécutées depuis le répertoire du backend lorsque cela est indiqué.
+
+### Génération du code de schéma
+
+Après une modification du schéma, générer le code associé :
+
+```bash
 go generate ./ent
 ```
 
-- Mode normal : 
+### Lancer le serveur
 
-```sh
+```bash
 go run .
 ```
 
-- Executer les migrations BDD : 
+### Exécuter les migrations
 
-```sh
+```bash
 go run . -mode=migrate
 ```
 
-- Executer les fixtures 
+### Charger les fixtures
 
-```sh
+```bash
 go run . -mode=fixture
 ```
 
-- Executer avec air pour le live reload
+### Développement avec rechargement automatique
 
-```sh
+```bash
 cd server && air
 ```
+
+## À propos
+
+Projet académique réalisé en équipe dans le cadre du Mastère à l'ESGI. Le dépôt est présenté comme un travail d'apprentissage et de conception backend ; aucune instance publique de démonstration n'est actuellement annoncée.
